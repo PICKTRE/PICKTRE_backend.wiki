@@ -130,4 +130,3 @@
   - `quantity` (number): 상품 수량.
   - `viewCount` (number): 상품 조회 수.
 
-# 인기별 상품 조회
