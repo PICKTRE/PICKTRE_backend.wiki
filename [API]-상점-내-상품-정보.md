@@ -60,4 +60,37 @@
 
 # 상품 수정
 
+## 상품 수정 API
+
+### 요약
+
+- **URL:** `/api/products/{msrl}`
+- **HTTP 메서드:** PUT
+
+### 요청
+
+#### 요청 예시
+
+```http
+PUT /api/products/123
+Content-Type: application/json
+```
+
+### 요청 바디 (Request Body)
+
+- `{msrl}` (경로 매개변수): 수정하려는 상품의 고유 식별 번호(msrl).
+- `productRequest` (JSON 바디): 수정할 상품 정보를 담은 JSON 형식의 데이터.
+
+#### 예시:
+
+```json
+{
+  "productName": "수정된 상품명",
+  "price": 8000,
+  "quantity": 20
+}
+```
+
+
+
 # 상품 삭제
