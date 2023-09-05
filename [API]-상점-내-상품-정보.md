@@ -120,7 +120,37 @@ Content-Type: application/json
 ```
 
 
-
-
-
 # 상품 삭제
+
+## 상품 삭제 API
+
+### 요약
+
+- **URL:** `/api/products/{msrl}`
+- **HTTP 메서드:** DELETE
+
+### 요청
+
+- **요청 예시:**
+
+    ```http
+    DELETE /api/products/123
+    ```
+
+- **요청 매개변수:**
+
+    - `{msrl}` (경로 매개변수): 삭제하려는 상품의 고유 식별 번호(msrl).
+
+### 응답
+
+- **성공 시 응답 코드:** 200 OK
+
+- **응답 본문 (성공 시):**
+
+    ```json
+    {
+      "success": true,
+      "code": 0,
+      "msg": "상품이 성공적으로 삭제되었습니다."
+    }
+    ```
